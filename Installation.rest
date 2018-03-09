@@ -1,4 +1,4 @@
-配制开发环境
+配置开发环境
 -----------
 
 First, set your app's secret key as an environment variable. For example,
