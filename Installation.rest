@@ -54,7 +54,7 @@ In a web browser, you can visit the application at ``http://localhost:5000/``. I
 
 对于 Windows 用户，上述最后一条命令中可能报错，请 Ctrl-C 关闭这个命令。随后，可以通过以下的命令启动后端服务器 ::
 
-    set FLASK_APP=autoapp.py # use export instead of set on Mac or Linux
+    set FLASK_APP=autoapp.py   # use "export" instead of "set" on Mac or Linux
     flask run
 
 至此，配置完毕。可以打开浏览器，访问 ``http://localhost:5000/``，查看部署好的页面。
