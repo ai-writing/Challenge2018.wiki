@@ -42,9 +42,9 @@ add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to syste
     npm install
     npm run build
     
-7. Copy the front end distribution to the back end project (You can also do it with GUI) 将前端编译好的文件，拷贝到本项目对应目录中 ::
+7. Copy the front end distribution to the back end project (You can also do it with GUI) 将前端编译好的文件，拷贝到本项目对应目录中。注意是把 dist/static/ 文件夹中的**内容**拷贝到 papersmith/static/ 下，不要在 static 文件夹下再嵌套一层 static。 ::
 
-    cp -r Front-End/dist/static Challenge2018/papersmith/static
+    cp -r Front-End/dist/static/* Challenge2018/papersmith/static
     mkdir Challenge2018/papersmith/templates/editor
     cp Front-End/dist/index.html Challenge2018/papersmith/templates/editor
 
