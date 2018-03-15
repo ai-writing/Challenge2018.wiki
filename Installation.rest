@@ -4,13 +4,11 @@
 First, set your app's secret key as an environment variable. For example,
 add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to system preferences.
 
-1. 首先，在环境变量中设置一个密钥，名为 ``PAPERSMITH_SECRET``，内容任意。Mac 和 Linux 使用以下代码，Windows 在系统设置中。
+1. 首先，在环境变量中设置一个密钥，名为 ``PAPERSMITH_SECRET``，内容任意。Mac 和 Linux 使用以下代码，Windows 在系统设置中。Mac 和 Linux 下为了将这个环境变量持久化，不用每次输入，可以修改 ~/.bash_rc，在其中也加入下面的命令。
 
 .. code-block:: bash
 
     export PAPERSMITH_SECRET='something-really-secret'
-
-**请先为整个项目新建一个文件夹，以下操作假设都在这个文件夹内进行。**
 
 2. Download the back end 下载后端（本项目） ::
 
@@ -41,7 +39,7 @@ add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to syste
     set FLASK_APP=autoapp.py   # use "export" instead of "set" on Mac or Linux
     flask run
 
-Mac 和 Linux 用户也可以在一行内设置环境变量、运行 ::
+Mac 和 Linux 用户也可以在一行内设置环境变量、运行。环境变量也可以用第 1 步的方法持久化，这样以后就不用指定 ``FLASK_APP`` 了 ::
 
     FLASK_APP=autoapp.py flask run
 
