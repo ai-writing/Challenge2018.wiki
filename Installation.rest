@@ -4,7 +4,7 @@
 First, set your app's secret key as an environment variable. For example,
 add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to system preferences.
 
-1. 首先，在环境变量中设置一个密钥，名为 ``PAPERSMITH_SECRET``，内容任意。Mac 和 Linux 使用以下代码，Windows 在系统设置中。Mac 和 Linux 下为了将这个环境变量持久化，不用每次输入，可以修改 ``~/.bash_rc``，在其中也加入下面的命令。
+1. 首先，在环境变量中设置一个密钥，名为 ``PAPERSMITH_SECRET``，内容任意。Mac 和 Linux 使用以下代码，Windows 在系统设置中。Mac 和 Linux 下为了将这个环境变量持久化，不用每次输入，可以修改 ``~/.bashrc``，在其中也加入下面的命令。
 
 .. code-block:: bash
 
