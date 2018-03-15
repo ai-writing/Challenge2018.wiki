@@ -1,0 +1,48 @@
+配置开发环境
+-----------
+
+First, set your app's secret key as an environment variable. For example,
+add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to system preferences.
+
+1. 首先，在环境变量中设置一个密钥，名为 ``PAPERSMITH_SECRET``，内容任意。Mac 和 Linux 使用以下代码，Windows 在系统设置中。
+
+.. code-block:: bash
+
+    export PAPERSMITH_SECRET='something-really-secret'
+
+**请先为整个项目新建一个文件夹，以下操作假设都在这个文件夹内进行。**
+
+2. Download the back end 下载后端（本项目） ::
+
+    git clone https://github.com/ai-writing/Challenge2018
+    cd Challenge2018
+
+3. (Optional) It is recommended that you use virtualenv_ to manage the python environment. If you choose to do so, create a new virtual env and activate it 推荐使用 virtualenv 创建 python 虚拟环境 ::
+
+    virtualenv venv
+    . venv/bin/activate
+
+.. _virtualenv: http://pythonguidecn.readthedocs.io/zh/latest/dev/virtualenvs.html
+
+4. (**Windows** only) If you are using Windows, make sure to run this command first. Windows 用户请先执行以下命令 ::
+
+    npm install -g win-node-env
+
+5. Run the following commands to bootstrap your environment (make sure you are in the ``Challenge2018`` directory) 配置本项目 ::
+
+    pip install -r requirements/dev.txt
+    npm install
+    npm run build
+    
+    npm start  # run the webpack dev server and flask server using concurrently
+
+对于 Windows 用户，上述最后一条命令中可能报错，请 Ctrl-C 关闭这个命令。随后，可以通过以下的命令启动后端服务器。在配置完后，运行时也可以使用以下命令 ::
+
+    set FLASK_APP=autoapp.py   # use "export" instead of "set" on Mac or Linux
+    flask run
+
+Mac 和 Linux 用户也可以在一行内设置环境变量、运行 ::
+
+    FLASK_APP=autoapp.py flask run
+
+至此，配置完毕。可以打开浏览器，访问 ``http://localhost:5000/``，查看部署好的页面。
