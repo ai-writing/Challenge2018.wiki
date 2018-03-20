@@ -18,10 +18,10 @@ git config --get core.excludesfile
    touch ~/.gitignore_global
    git config --global core.excludesfile '~/.gitignore_global'
    ```
-   请编辑 `~/.gitignore_global` 文件。
+   请编辑 `~/.gitignore_global` 文件，粘贴适合你的系统的 gitignore 文件，可以参考本页上方的链接。
    - Windows cmd:
    ```
    echo > %USERPROFILE%\.gitignore_global
    git config --global core.excludesfile "%USERPROFILE%\.gitignore_global"
    ```
-   请编辑 `用户文件夹/.gitignore_global` 文件。
+   请编辑 `用户文件夹/.gitignore_global` 文件，粘贴适合你的系统的 gitignore 文件，可以参考本页上方的链接。
