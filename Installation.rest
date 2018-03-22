@@ -1,3 +1,13 @@
+Prerequisites
+-------------
+======================  ======================
+Package name            How to get it?
+======================  ======================
+Node.js (includes npm)  https://nodejs.org/en/
+Python 3 (recommended)  https://www.python.org/downloads/
+PostgreSQL              https://www.postgresql.org/download/
+======================  ======================
+
 配置开发环境
 -----------
 
@@ -26,7 +36,7 @@ add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to syste
 
     npm install -g win-node-env
 
-5. (**Win10 with python3.6+** only) If you are using python3.6 or higher on Windows,  make sure to run this command first.在Windows10和python3.6环境下，请先执行以下命令：
+(**Windows 10 with python 3.6+** only) If you are using Python 3.6 or higher on Windows 10,  make sure to run this command first. 在 Windows 10 和 python 3.6 环境下，请执行以下命令： ::
 
     chcp 65001
 
