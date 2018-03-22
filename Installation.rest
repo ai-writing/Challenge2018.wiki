@@ -15,7 +15,7 @@ add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to syste
     git clone https://github.com/ai-writing/Challenge2018
     cd Challenge2018
 
-3. (Optional) It is recommended that you use virtualenv_ to manage the python environment. If you choose to do so, create a new virtual env and activate it 推荐使用 virtualenv 创建 python3 虚拟环境（使用Anaconda可能报错） ::
+3. (Optional) It is recommended that you use virtualenv_ to manage the python environment. If you choose to do so, create a new virtual env and activate it 推荐使用 virtualenv 创建 python3 虚拟环境 ::
 
     virtualenv venv
     . venv/bin/activate
@@ -26,7 +26,7 @@ add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to syste
 
     npm install -g win-node-env
 
-5. Run the following commands to bootstrap your environment (make sure you are in the ``Challenge2018`` directory) 配置本项目 ::
+5. Run the following commands to bootstrap your environment (make sure you are in the ``Challenge2018`` directory) 配置本项目（在Windows10+python3.6下，先执行chcp 65001） ::
 
     pip install -r requirements/dev.txt
     npm install
