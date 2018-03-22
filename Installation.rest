@@ -26,7 +26,9 @@ add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to syste
 
     npm install -g win-node-env
 
-5. Run the following commands to bootstrap your environment (make sure you are in the ``Challenge2018`` directory) 配置本项目（在Windows10+python3.6下，先执行chcp 65001） ::
+5. Run the following commands to bootstrap your environment (make sure you are in the ``Challenge2018`` directory) 配置本项目 ::
+    #on Windows10 + python3.6
+    #chcp 65001
 
     pip install -r requirements/dev.txt
     npm install
