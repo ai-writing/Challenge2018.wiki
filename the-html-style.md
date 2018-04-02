@@ -1,5 +1,5 @@
 # err spelling
-`<!-- 以下是后端传回的html样式 -->
+<!-- 以下是后端传回的html样-->
 <div style="background:rgb(79,145,210);width:140px;margin:20px;position:relative;top:10px" >
     <li style="color:#fff;text-indent:5px;">单词拼写错误</li>
 </div>
@@ -8,8 +8,7 @@
     <img src="/static/img/array.png" style="width:40px;">
     <span style="background:rgb(79,145,210);color:#fff;padding:4px;">efficient</span>
 </div>
-<div style="margin:10px 10px 10px 20px;">One cares about making the process repeatable and <span style="color:rgb(79,145,210);font-weight:bold">efficient</span></div>
-`
+<div style="margin:10px 10px 10px 20px;">One cares about making the process repeatable and <span style="color:rgb(79,145,210);font-weight:bold">efficient</span></div>`<div>`
 
 # err grammar
 <!-- 以下是后端传回的html样式 -->
