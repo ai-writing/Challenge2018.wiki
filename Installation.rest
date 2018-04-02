@@ -23,9 +23,10 @@ add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to syste
 2. Download the back end 下载后端（本项目） ::
 
     git clone https://github.com/ai-writing/Challenge2018
-    cd Challenge2018
+    git checkout dev   # 切换到 dev 分支
+    cd Challenge2018   # 进入项目文件夹
 
-3. (Optional) It is recommended that you use virtualenv_ to manage the python environment. If you choose to do so, create a new virtual env and activate it 推荐使用 virtualenv 创建 python3 虚拟环境 ::
+3. (Optional) It is recommended that you use virtualenv_ to manage the python environment. If you choose to do so, create a new virtual env and activate it 推荐使用 virtualenv（或 virtualenvwrapper）创建 python3 虚拟环境 ::
 
     virtualenv venv
     . venv/bin/activate
@@ -42,9 +43,9 @@ add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to syste
 
 5. Run the following commands to bootstrap your environment (make sure you are in the ``Challenge2018`` directory) 配置本项目 ::
 
-    pip install -r requirements/dev.txt
-    npm install
-    npm run build
+    pip install -r requirements/dev.txt   # 安装依赖的 python 包
+    npm install    # 安装依赖的 node 包
+    npm run build  # 编译本项目
     
     npm start  # run the webpack dev server and flask server using concurrently
 
