@@ -1,98 +1,98 @@
 ## err spelling
 ```html
 <!-- 以下是后端传回的html样式 -->
-<div style="background:rgb(79,145,210);width:140px;margin:20px;position:relative;top:10px" >
-    <li style="color:#fff;text-indent:5px;">单词拼写错误</li>
+<div class="es-tag">
+    <li class="es-tag-li">单词拼写错误</li>
 </div>
-<div style="margin:0 10px 0 20px;font-size:18px">
-    <span style="text-decoration:line-through; color:#FF0000"><span style="color:#000">efficiant</span></span>
+<div class="es-word">
+    <span class="es-origin-line"><span class="es-origin-word">efficiant</span></span>
     <img src="/static/img/array.png" style="width:40px;">
-    <span style="background:rgb(79,145,210);color:#fff;padding:4px;">efficient</span>
+    <span class="es-now-word">efficient</span>
 </div>
-<div style="margin:10px 10px 10px 20px;">One cares about making the process repeatable and <span style="color:rgb(79,145,210);font-weight:bold">efficient</span></div>
+<div class="es-example">One cares about making the process repeatable and <span class="es-example-word">efficient</span></div>
 ```
 
 ## err grammar
 ```html
 <!-- 以下是后端传回的html样式 -->
-<div style="background:rgb(79,145,210);width:140px;margin:20px;position:relative;top:10px" >
-    <li style="color:#fff;text-indent:5px;">词组搭配错误</li>
+<div class="eg-tag">
+    <li class="eg-tag-li">词组搭配错误</li>
 </div>
-<div style="margin-left:20px;font-size:18px">
-    <span style="text-decoration:line-through; color:#FF0000"><span style="color:#000">convenient for</span></span>
+<div class="eg-grammar">
+    <span class="eg-origin-line"><span class="eg-origin-grammar">convenient for</span></span>
     <img src="/static/img/array.png" style="width:40px;">
-    <span style="background:rgb(79,145,210);color:#fff;padding:4px;">convenient to</span>
+    <span class="eg-now-grammar">convenient to</span>
 </div>
-<div style="font-weight:bold;color:rgb(113,113,113);margin:10px 10px 0 20px;">A <span style="background:rgb(79,145,210);color:#fff">convenient</span> time <span style="background:rgb(79,145,210);color:#fff">for</span> receive guests.</div>
-<div style="color:rgb(117,117,117);margin:0 10px 0 20px;line-height:15px;">suitable for your purpose and needs and causing xxx</div>
-<div style="color:rgb(79,145,210);font-weight:bold;font-size:17px;margin:0 10px 0 20px;">examples</div>
-<div style="color:rgb(117,117,117);font-style:oblique;margin:0 10px 10px 20px;line-height:15px;">
-    <span>This place is close and <span>convenient to</span> the street car</span>
+<div class="eg-origin-example">A <span class="eg-origin-example-grammar">convenient</span> time <span class="eg-origin-example-grammar">for</span> receive guests.</div>
+<div class="eg-origin-exp">suitable for your purpose and needs and causing xxx</div>
+<div class="eg-example-tag">examples</div>
+<div class="eg-example">
+    <span>This place is close and <span class="eg-example-grammar">convenient to</span> the street car</span>
 </div>
 ```
 
 ## err semantic
 ```html
 <!-- 以下是后端传回的html样式 -->
-<div style="background:rgb(79,145,210);width:140px;margin:20px;position:relative;top:10px" >
-    <li style="color:#fff;text-indent:5px;">知识性错误</li>
+<div class="ese-tag">
+    <li class="ese-tag-li">知识性错误</li>
 </div>
-<div style="margin:0 10px 0 20px">整句话无语法性错误，但语义有知识性错误</div>
-<div style="margin:0 10px 0 20px;color:rgb(117,117,117);">The <span style="color:#ff0000">Imperial Palace</span> has a long history originated in <span style="color:#ff0000;text-decoration:line-through;">Qing</span> Dynasty</div>
-<div style="margin:0 10px 0 20px;color:rgb(79,145,210);">The Imperial Palace has a long history originated in Ming Dynasty</div>
+<div class="ese-exp">整句话无语法性错误，但语义有知识性错误</div>
+<div class="ese-origin">The <span class="ese-origin-semantic">Imperial Palace</span> has a long history originated in <span class="ese-origin-line">Qing</span> Dynasty</div>
+<div class="ese-now-semantic">The Imperial Palace has a long history originated in Ming Dynasty</div>
 ```
 
 ## sug spelling
 ```html
 <!-- 以下是后端传回的html样式 -->
-<div style="background:rgb(79,145,210);width:140px;margin:20px;position:relative;top:10px" >
-    <li style="color:#fff;text-indent:5px;">单词拼写错误</li>
+<div class="ss-tag">
+    <li class="ss-tag-li">单词拼写错误</li>
 </div>
-<div style="margin:0 10px 0 20px;font-size:18px">
-    <span style="text-decoration:line-through; color:rgb(238,188,80)"><span style="color:#000">efficiant</span></span>
+<div class="ss-word">
+    <span class="ss-origin-line"><span class="ss-origin-word">efficiant</span></span>
     <img src="/static/img/array.png" style="width:40px;">
-    <span style="background:rgb(79,145,210);color:#fff;padding:4px;">efficient</span>
+    <span class="ss-now-word">efficient</span>
 </div>
-<div style="margin:10px 10px 10px 20px;">One cares about making the process repeatable and <span style="color:rgb(79,145,210);font-weight:bold">efficient</span></div>
+<div class="ss-example">One cares about making the process repeatable and <span class="ss-example-word">efficient</span></div>
 ```
 
 ## sug grammar
 ```html
 <!-- 以下是后端传回的html样式 -->
-<div style="background:rgb(79,145,210);width:140px;margin:20px;position:relative;top:10px" >
-    <li style="color:#fff;text-indent:5px;">词组搭配错误</li>
+<div class="sg-tag">
+    <li class="sg-tag-li">词组搭配错误</li>
 </div>
-<div style="margin-left:20px;font-size:18px">
-    <span style="text-decoration:line-through; color: rgb(238,188,80);"><span style="color:#000">convenient for</span></span>
+<div class="sg-grammar">
+    <span class="sg-origin-line"><span class="sg-origin-grammar">convenient for</span></span>
     <img src="/static/img/array.png" style="width:40px;">
-    <span style="background:rgb(79,145,210);color:#fff;padding:4px;">convenient to</span>
+    <span class="sg-now-grammar">convenient to</span>
 </div>
-<div style="font-weight:bold;color:rgb(113,113,113);margin:10px 10px 0 20px;">A <span style="background:rgb(79,145,210);color:#fff">convenient</span> time <span style="background:rgb(79,145,210);color:#fff">for</span> receive guests.</div>
-<div style="color:rgb(117,117,117);margin:0 10px 0 20px;line-height:15px;">suitable for your purpose and needs and causing xxx</div>
-<div style="color:rgb(79,145,210);font-weight:bold;font-size:17px;margin:0 10px 0 20px;">examples</div>
-<div style="color:rgb(117,117,117);font-style:oblique;margin:0 10px 10px 20px;line-height:15px;">
-    <span>This place is close and <span>convenient to</span> the street car</span>
+<div class="sg-origin-example">A <span class="sg-origin-example-grammar">convenient</span> time <span class="sg-origin-example-grammar">for</span> receive guests.</div>
+<div class="sg-origin-exp">suitable for your purpose and needs and causing xxx</div>
+<div class="sg-example-tag">examples</div>
+<div class="sg-example">
+    <span>This place is close and <span class="sg-example-grammar">convenient to</span> the street car</span>
 </div>
 ```
 
 ## sug semantic
 ```html
 <!-- 以下是后端传回的html样式 -->
-<div style="background:rgb(79,145,210);width:140px;margin:20px;position:relative;top:10px" >
-    <li style="color:#fff;text-indent:5px;">知识性错误</li>
+<div class="sse-tag">
+    <li class="sse-tag-li">知识性错误</li>
 </div>
-<div style="margin:0 10px 0 20px">整句话无语法性错误，但语义有知识性错误</div>
-<div style="margin:0 10px 0 20px;color:rgb(117,117,117);">The <span style="color: rgb(238,188,80);">Imperial Palace</span> has a long history originated in <span style="color:rgb(238,188,80);text-decoration:line-through;">Qing</span> Dynasty</div>
-<div style="margin:0 10px 0 20px;color:rgb(79,145,210);">The Imperial Palace has a long history originated in Ming Dynasty</div>
+<div class="sse-exp">整句话无语法性错误，但语义有知识性错误</div>
+<div class="sse-origin">The <span class="sse-origin-semantic">Imperial Palace</span> has a long history originated in <span class="sse-origin-line">Qing</span> Dynasty</div>
+<div class="sse-now-semantic">The Imperial Palace has a long history originated in Ming Dynasty</div>
 ```
 
 ## sug structure
 ```html
 <!-- 以下是后端传回的html样式 -->
-<div style="background:rgb(79,145,210);width:140px;margin:20px;position:relative;top:10px" >
-    <li style="color:#fff;text-indent:5px;">句式结构错误</li>
+<div class="sst-tag" >
+    <li class="sst-tag-li">句式结构错误</li>
 </div>
-<div style="margin:0 10px 0 20px">从句式结构考虑，整句话有累赘错误</div>
-<div style="margin:0 10px 0 20px;color:rgb(117,117,117);">The <span style="color:rgb(238,188,80);text-decoration:line-through;">Imperial Palace</span> has a long history originated in Dynasty</div>
-<div style="margin:0 10px 0 20px;color:rgb(79,145,210);">The Imperial Palace has a long history originated in Ming Dynasty</div>
+<div class="sst-exp">从句式结构考虑，整句话有累赘错误</div>
+<div class="sst-origin">The <span class="sst-origin-word">Imperial Palace</span> has a long history originated in Dynasty</div>
+<div class="sst-now">The Imperial Palace has a long history originated in Ming Dynasty</div>
 ```
