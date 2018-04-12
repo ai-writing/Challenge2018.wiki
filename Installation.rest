@@ -47,6 +47,12 @@ add the following to ``.bashrc`` or ``.bash_profile``. For Windows, add to syste
     npm install    # 安装依赖的 node 包
     npm run build  # 编译本项目
     
+6. 根据 Dependancies_ 的要求安装依赖。
+
+.. _Dependancies: https://github.com/ai-writing/Challenge2018/wiki/Dependancies
+
+7. 启动系统 ::
+
     npm start  # run the webpack dev server and flask server using concurrently
 
 对于 Windows 用户，上述最后一条命令中可能报错，请 Ctrl-C 关闭这个命令。随后，可以通过以下的命令启动后端服务器。在配置完后，运行时也可以使用以下命令 ::
