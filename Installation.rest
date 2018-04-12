@@ -1,12 +1,12 @@
 Prerequisites
 -------------
-======================  ======================
-Package name            How to get it?
-======================  ======================
-Node.js (includes npm)  https://nodejs.org/en/
-Python 3                https://www.python.org/downloads/
-PostgreSQL              https://www.postgresql.org/download/
-======================  ======================
+========================  ======================
+Package name              How to get it?
+========================  ======================
+Node.js 8 (includes npm)  https://nodejs.org/en/
+Python 3                  https://www.python.org/downloads/
+PostgreSQL                https://www.postgresql.org/download/
+========================  ======================
 
 配置开发环境
 -----------
